@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HUBIT｜不動産管理・賃貸仲介・売買仲介｜東京都墨田区石原</title>
+<meta name="description" content="HUBITは、不動産管理と賃貸仲介・売買仲介を行う不動産会社です。オーナー様とご入居者様の双方に寄り添い、日々の管理からお部屋探し・お取引まで、分かりやすく丁寧にお応えします。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="HUBIT｜不動産管理・賃貸仲介・売買仲介｜東京都墨田区石原">
+<meta property="og:description" content="HUBITは、不動産管理と賃貸仲介・売買仲介を行う不動産会社です。オーナー様とご入居者様の双方に寄り添い、日々の管理からお部屋探し・お取引まで、分かりやすく丁寧にお応えします。">
+<meta property="og:image" content="https://tomuyankun0308-create.github.io/hubit-lp-editorial-pages/img/hero.jpg">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#FFFFFF; --cream:#F7F5F0; --ink:#1E2430; --navy:#1F315A;
+  --hair:#D9D4C8; --tint:#E9EDF4;
+  --serif:"Shippori Mincho","Yu Mincho",serif;
+  --sans:"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;
+  --en:"Cormorant Garamond",Georgia,serif;
+  --ease:cubic-bezier(0.22,1,0.36,1);
+  --r:2px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:var(--sans);font-size:15px;line-height:1.9;color:var(--ink);background:var(--paper);overflow-x:hidden;-webkit-font-smoothing:antialiased;word-break:auto-phrase;overflow-wrap:anywhere}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+ul{list-style:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 32px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:.04em;color:var(--navy)}
+.num{font-family:var(--en);font-weight:500;letter-spacing:.06em}
+
+/* skip link */
+.skip{position:absolute;left:12px;top:-60px;background:var(--navy);color:#fff;padding:8px 16px;border-radius:var(--r);z-index:100;text-decoration:none;transition:top .2s}
+.skip:focus{top:12px}
+
+/* header */
+.hd{position:sticky;top:0;z-index:50;background:var(--paper);border-bottom:1px solid var(--hair)}
+.hd .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:var(--en);font-weight:600;font-size:26px;letter-spacing:.14em;color:var(--navy);text-decoration:none}
+.panel{display:flex;align-items:center;gap:36px}
+.panel ul{display:flex;gap:28px}
+.panel a{text-decoration:none;font-size:14px;letter-spacing:.06em}
+.panel ul a{padding:6px 0;border-bottom:1px solid transparent;transition:border-color .24s var(--ease)}
+.panel ul a:hover{border-bottom-color:var(--navy)}
+.hd-tel{display:flex;flex-direction:column;line-height:1.35;border-left:1px solid var(--hair);padding-left:28px}
+.hd-tel small{font-size:11px;color:#5b6270;letter-spacing:.08em}
+.hd-tel a{font-family:var(--en);font-weight:600;font-size:22px;color:var(--navy);letter-spacing:.06em}
+.menu-btn{display:none;font:inherit;font-size:13px;letter-spacing:.08em;background:none;border:1px solid var(--navy);color:var(--navy);padding:6px 14px;border-radius:var(--r);cursor:pointer}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(16px);transition:opacity 680ms var(--ease),transform 680ms var(--ease);transition-delay:var(--d,0ms)}
+.js .rv.on{opacity:1;transform:none}
+
+/* hero */
+.hero{padding:72px 0 88px;background:var(--cream);border-bottom:1px solid var(--hair)}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:64px;align-items:center}
+.hero h1{font-size:clamp(30px,4vw,46px);line-height:1.5;letter-spacing:.05em}
+.hero h1 span{display:block}
+.lead{margin-top:28px;max-width:34em}
+.hero-cta{margin-top:36px;display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 28px;background:var(--navy);color:#fff;border-radius:var(--r);text-decoration:none;font-weight:500;font-size:14px;letter-spacing:.08em;text-align:center;transition:background-color .24s var(--ease)}
+.btn:hover{background:#16244a}
+.tel-box{border-left:1px solid var(--hair);padding-left:20px;line-height:1.5}
+.tel-box small{display:block;font-size:12px;color:#5b6270;letter-spacing:.08em}
+.tel-box a{font-family:var(--en);font-weight:600;font-size:30px;color:var(--navy);text-decoration:none;letter-spacing:.06em}
+.hero-meta{margin-top:28px;display:flex;flex-wrap:wrap;gap:6px 28px;font-size:13px;color:#4a5160}
+.hero-meta dt{display:inline;color:#5b6270}
+.hero-meta dt::after{content:"　"}
+.hero-meta dd{display:inline}
+.hero-meta div{display:block}
+.photo{border-radius:var(--r);overflow:hidden;background:var(--tint)}
+.photo img{width:100%;aspect-ratio:3/2;object-fit:cover}
+
+/* sections */
+section{padding:112px 0}
+.sec-head{margin-bottom:56px}
+.sec-head h2{font-size:clamp(26px,3vw,34px);line-height:1.5}
+.sec-head h2::after{content:"";display:block;width:40px;height:1px;background:var(--navy);margin-top:20px}
+.sec-head p{margin-top:24px;max-width:36em}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(12,1fr);column-gap:48px;align-items:center;padding:56px 0;border-top:1px solid var(--hair)}
+.svc:last-child{border-bottom:1px solid var(--hair)}
+.svc .photo{grid-column:1/7}
+.svc .txt{grid-column:8/13}
+.svc.flip .photo{grid-column:7/13;grid-row:1}
+.svc.flip .txt{grid-column:1/6;grid-row:1}
+.svc.plain{background:var(--tint);padding:56px 40px;border-radius:var(--r);margin-top:56px;border:0}
+.svc.plain .txt{grid-column:3/11}
+.svc .num{display:block;font-size:44px;line-height:1;color:var(--navy);margin-bottom:16px}
+.svc h3{font-size:22px;line-height:1.55;margin-bottom:14px}
+.svc.plain .txt{display:grid;grid-template-columns:auto 1fr;column-gap:32px}
+.svc.plain .num{grid-row:1/3}
+
+/* reasons */
+.reasons{background:var(--cream);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.rs{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--navy)}
+.rs li{padding:36px 32px 8px 0}
+.rs li+li{padding-left:32px;border-left:1px solid var(--hair)}
+.rs .num{display:block;font-size:34px;line-height:1;margin-bottom:16px;color:var(--navy)}
+.rs h3{font-size:19px;line-height:1.6;margin-bottom:12px}
+
+/* company */
+.co{display:grid;grid-template-columns:1.5fr 1fr;gap:64px;align-items:start}
+.co dl{border-top:1px solid var(--navy)}
+.co dl>div{display:grid;grid-template-columns:11em 1fr;gap:20px;padding:18px 0;border-bottom:1px solid var(--hair)}
+.co dt{font-size:13px;color:#4a5160;letter-spacing:.06em}
+.co dd a{color:var(--navy)}
+.co .photo img{aspect-ratio:4/3;object-position:50% 45%}
+
+/* contact */
+.contact{background:var(--tint);border-top:1px solid var(--hair)}
+.cbox{background:var(--paper);border:1px solid var(--hair);border-radius:var(--r);display:grid;grid-template-columns:1.3fr 1fr 1fr;}
+.cbox>div{padding:36px 32px}
+.cbox>div+div{border-left:1px solid var(--hair)}
+.cbox small,.cbox dt{display:block;font-size:12px;color:#4a5160;letter-spacing:.08em}
+.cbox .tel{font-family:var(--en);font-weight:600;font-size:clamp(28px,3.4vw,38px);color:var(--navy);text-decoration:none;letter-spacing:.05em;line-height:1.4;display:inline-block}
+.cbox dl>div+div{margin-top:14px}
+.cbox dd{font-size:16px}
+.cta-row{margin-top:36px}
+
+/* footer */
+footer{background:var(--navy);color:#e9edf4;padding:72px 0 32px;font-size:13px}
+footer .top{display:grid;grid-template-columns:1.4fr 1fr;gap:56px;padding-bottom:48px;border-bottom:1px solid rgba(255,255,255,.22)}
+footer .logo{color:#fff;display:inline-block;margin-bottom:12px}
+footer .co-name{font-size:16px;color:#fff}
+footer address{font-style:normal;margin-top:6px}
+footer dl{margin-top:20px;display:grid;grid-template-columns:auto 1fr;gap:4px 20px}
+footer dt{opacity:.75}
+footer dd a{color:#fff}
+footer nav ul{display:grid;gap:8px}
+footer nav a{text-decoration:none;border-bottom:1px solid transparent}
+footer nav a:hover{border-bottom-color:#fff}
+footer .legal{margin-top:32px}
+footer .legal ul{display:flex;flex-wrap:wrap;gap:6px 28px;opacity:.85}
+footer small{display:block;margin-top:28px;font-family:var(--en);font-size:14px;letter-spacing:.08em;opacity:.8}
+
+:focus-visible{outline:2px solid var(--navy);outline-offset:3px}
+footer :focus-visible{outline-color:#fff}
+
+@media (max-width:900px){
+  .wrap{padding:0 20px}
+  section{padding:72px 0}
+  .menu-btn{display:block}
+  .panel{display:none;position:absolute;left:0;right:0;top:64px;background:var(--paper);border-bottom:1px solid var(--hair);flex-direction:column;align-items:stretch;gap:0;padding:8px 20px 24px}
+  .panel.open{display:flex}
+  .panel ul{flex-direction:column;gap:0}
+  .panel ul a{display:block;padding:14px 0;border-bottom:1px solid var(--hair);font-size:15px}
+  .hd-tel{border-left:0;padding:20px 0 0}
+  .hero{padding:40px 0 56px}
+  .hero .wrap{grid-template-columns:1fr;gap:36px}
+  .hero .photo{order:-1}
+  .tel-box a{font-size:26px}
+  .sec-head{margin-bottom:36px}
+  .svc{display:block;padding:36px 0}
+  .svc .photo{margin-bottom:24px}
+  .svc.plain{padding:32px 20px;margin-top:36px}
+  .svc.plain .txt{display:block}
+  .rs{grid-template-columns:1fr}
+  .rs li,.rs li+li{padding:28px 0 12px;border-left:0}
+  .rs li+li{border-top:1px solid var(--hair)}
+  .co{grid-template-columns:1fr;gap:36px}
+  .co .photo{order:-1}
+  .co dl>div{grid-template-columns:1fr;gap:2px;padding:14px 0}
+  .cbox{grid-template-columns:1fr}
+  .cbox>div{padding:24px 20px}
+  .cbox>div+div{border-left:0;border-top:1px solid var(--hair)}
+  .btn{width:100%}
+  footer{padding:56px 0 28px}
+  footer .top{grid-template-columns:1fr;gap:36px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .rv{opacity:1;transform:none;transition:none}
+}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+
+<header class="hd">
+  <div class="wrap">
+    <a class="logo" href="#top">HUBIT</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="panel">メニュー</button>
+    <div class="panel" id="panel">
+      <nav aria-label="主要">
+        <ul>
+          <li><a href="#services">事業内容</a></li>
+          <li><a href="#company">会社概要</a></li>
+          <li><a href="#contact">お問い合わせ</a></li>
+        </ul>
+      </nav>
+      <div class="hd-tel">
+        <small>お電話でのご相談</small>
+        <a href="tel:03-6821-4595">03-6821-4595</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <h1 class="rv">
+          <span>大切な不動産に、</span>
+          <span>誠実な管理と</span>
+          <span>確かな安心を。</span>
+        </h1>
+        <p class="lead rv" style="--d:80ms">HUBITは、不動産管理と賃貸仲介・売買仲介を行う不動産会社です。オーナー様とご入居者様の双方に寄り添い、日々の管理からお部屋探し・お取引まで、分かりやすく丁寧にお応えします。</p>
+        <div class="hero-cta rv" style="--d:160ms">
+          <a class="btn" href="#contact">お問い合わせ・ご相談</a>
+          <div class="tel-box">
+            <small>お電話でのご相談</small>
+            <a href="tel:03-6821-4595">03-6821-4595</a>
+          </div>
+        </div>
+        <dl class="hero-meta rv" style="--d:240ms">
+          <div><dt>受付時間</dt><dd>10時〜19時</dd></div>
+          <div><dt>定休日</dt><dd>なし</dd></div>
+        </dl>
+      </div>
+      <div class="photo rv" style="--d:120ms">
+        <img src="img/hero.jpg" width="1800" height="1200" alt="青空を背景に見上げた、ガラス窓の並ぶ中高層マンションの外観">
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head rv"><h2>事業内容</h2></div>
+      <div class="svcs">
+        <article class="svc">
+          <div class="photo rv"><img src="img/service1.jpg" width="1260" height="838" loading="lazy" alt="バルコニーが規則的に並ぶ集合住宅の外壁"></div>
+          <div class="txt rv" style="--d:80ms">
+            <span class="num">01</span>
+            <h3>不動産管理</h3>
+            <p>入居者募集や契約手続き、家賃の集金・送金、退去立会い、修繕の手配など、物件の日々の維持管理を行います。</p>
+          </div>
+        </article>
+        <article class="svc flip">
+          <div class="photo rv"><img src="img/service2.jpg" width="1000" height="1500" loading="lazy" alt="机の上で書類を確認しながら打ち合わせをする二人の手元" style="object-position:50% 58%"></div>
+          <div class="txt rv" style="--d:80ms">
+            <span class="num">02</span>
+            <h3>賃貸仲介・売買仲介</h3>
+            <p>居住用・事業用の賃貸物件のご紹介と、不動産売買の仲介を行います。</p>
+          </div>
+        </article>
+        <article class="svc plain">
+          <div class="txt rv">
+            <span class="num">03</span>
+            <h3>宿泊事業の委託、運営</h3>
+            <p>不動産の管理と連携し、宿泊施設の運営を受託します。客室の運営管理や宿泊者対応、施設の維持管理など、日々の運営をサポートします。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="reasons" id="reasons">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <h2>HUBITが<br>選ばれる理由</h2>
+        <p>派手さよりも、「安心して任せられること」を第一に。日々の対応の質を大切にしています。</p>
+      </div>
+      <ul class="rs">
+        <li class="rv">
+          <span class="num">01</span>
+          <h3>丁寧で透明性の高い報告</h3>
+          <p>修繕の必要性や収支の内訳、入居状況などを共有します。判断材料を明確にお伝えし、納得のいくご判断を支えます。</p>
+        </li>
+        <li class="rv" style="--d:80ms">
+          <span class="num">02</span>
+          <h3>物件ごとの実情に合う提案</h3>
+          <p>立地や築年数、周囲の需要、オーナー様のお考えを踏まえ、現実的で無理のない管理方針をご提案します。</p>
+        </li>
+        <li class="rv" style="--d:160ms">
+          <span class="num">03</span>
+          <h3>相談しやすい誠実な窓口</h3>
+          <p>日々の確認事項から、お部屋探しやお取引のご相談まで。連絡のしやすさと迅速な初動で、長くお付き合いできる関係を築きます。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="company">
+    <div class="wrap">
+      <div class="sec-head rv"><h2>会社概要</h2></div>
+      <div class="co">
+        <dl class="rv">
+          <div><dt>商号</dt><dd>株式会社HUBIT</dd></div>
+          <div><dt>代表者</dt><dd>横山 勇樹</dd></div>
+          <div><dt>所在地</dt><dd>東京都墨田区石原1丁目10-4 イーエムシービル1階</dd></div>
+          <div><dt>宅地建物取引業免許</dt><dd>東京都知事免許（1）第113507号</dd></div>
+          <div><dt>所属団体</dt><dd>公益社団法人 東京都宅地建物取引業協会</dd></div>
+          <div><dt>事業内容</dt><dd>不動産管理 / 賃貸仲介・売買仲介 / 宿泊事業の委託、運営</dd></div>
+          <div><dt>営業時間</dt><dd>10時〜19時</dd></div>
+          <div><dt>定休日</dt><dd>なし</dd></div>
+          <div><dt>電話番号</dt><dd><a href="tel:03-6821-4595">03-6821-4595</a></dd></div>
+          <div><dt>メールアドレス</dt><dd>hubit0916@gmail.com</dd></div>
+        </dl>
+        <div class="photo rv" style="--d:120ms">
+          <img src="img/city.jpg" width="1000" height="1333" loading="lazy" alt="夕暮れの街に建つ、廊下の照明が灯る集合住宅">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="sec-head rv"><h2>お問い合わせ</h2></div>
+      <div class="cbox rv">
+        <div>
+          <small>お電話でのご相談</small>
+          <a class="tel" href="tel:03-6821-4595">03-6821-4595</a>
+        </div>
+        <div>
+          <dl>
+            <div><dt>受付時間</dt><dd>10時〜19時</dd></div>
+            <div><dt>定休日</dt><dd>なし</dd></div>
+          </dl>
+        </div>
+        <div>
+          <dl><div><dt>メールアドレス</dt><dd>hubit0916@gmail.com</dd></div></dl>
+        </div>
+      </div>
+      <p class="cta-row rv"><a class="btn" href="https://hubit0916.com/" target="_blank" rel="noopener">公式サイトのお問い合わせフォームへ</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <a class="logo" href="#top">HUBIT</a>
+        <p class="co-name">株式会社HUBIT</p>
+        <address>東京都墨田区石原1丁目10-4 イーエムシービル1階</address>
+        <p>東京都知事免許（1）第113507号</p>
+        <dl>
+          <dt>電話番号</dt><dd><a href="tel:03-6821-4595">03-6821-4595</a></dd>
+          <dt>メールアドレス</dt><dd>hubit0916@gmail.com</dd>
+          <dt>営業時間</dt><dd>10時〜19時</dd>
+          <dt>定休日</dt><dd>なし</dd>
+        </dl>
+      </div>
+      <nav aria-label="フッター">
+        <ul>
+          <li><a href="#services">事業内容</a></li>
+          <li><a href="#reasons">HUBITが選ばれる理由</a></li>
+          <li><a href="#company">会社概要</a></li>
+          <li><a href="#contact">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="legal">
+      <ul>
+        <li>プライバシーポリシー</li>
+        <li>サイトポリシー</li>
+        <li>反社会的勢力に対する基本方針</li>
+      </ul>
+      <small>© 2026 株式会社HUBIT</small>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var btn=document.querySelector('.menu-btn'),panel=document.getElementById('panel');
+  function setMenu(open){
+    panel.classList.toggle('open',open);
+    btn.setAttribute('aria-expanded',open);
+    btn.textContent=open?'閉じる':'メニュー';
+  }
+  btn.addEventListener('click',function(){setMenu(!panel.classList.contains('open'))});
+  panel.addEventListener('click',function(e){if(e.target.closest('a'))setMenu(false)});
+
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('on')});return}
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('on');io.unobserve(en.target)}});
+  },{threshold:.1,rootMargin:'0px 0px -40px 0px'});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
